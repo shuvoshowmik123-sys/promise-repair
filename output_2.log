@@ -1,0 +1,29 @@
+﻿Super Admin already exists, skipping seed.
+Session config: { isProduction: false, isReplit: false, useSecureCookie: false }
+node.exe : Google 
+OAuth credentials 
+not configured. 
+Google Sign-In will 
+be disabled.
+At line:1 char:1
++ & "C:\Program Files
+\nodejs/node.exe" 
+"C:\Users\Promiss 
+technology\App ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (Google    
+ OAuth cr...ll be    
+ disabled.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+11:32:18 AM [express] serving on port 5000
+11:34:00 AM [express] GET /api/job-tickets 200 in 52ms :: []
